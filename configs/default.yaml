@@ -1,0 +1,22 @@
+app:
+  name: multi-agent-anomaly-analysis
+  env: local
+
+features:
+  redis: false
+  llm: false
+  prophet: false
+  stl: true
+
+detection:
+  zscore: true
+  iqr: true
+  rolling: true
+  stl: true
+  isolation_forest: true
+  zscore_threshold: 2.5
+  iqr_multiplier: 1.5
+  rolling_window: 7
+  rolling_threshold: 2.0
+  isolation_contamination: 0.08
+
